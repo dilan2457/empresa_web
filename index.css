@@ -79,3 +79,47 @@ html {
     justify-content: space-between;
     align-items: center;
 }
+
+
+.small-text{
+    color: #9cb2cd;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.hero-text h1{
+    color: white;
+    font-size: 50px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-text span{
+    color: #5f86bb;
+}
+
+.description{
+    width: 500px;
+    color: #7f96b3;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.hero-image{
+    width: 420px;
+    height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-card{
+    width: 300px;
+    height: 360px;
+    background: #e7ddcf;
+    border-radius: 18px;
+    transform: rotate(-8deg);
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
